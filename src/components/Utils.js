@@ -122,3 +122,7 @@ export const contactItems = [
     }
 ];
 
+
+export const contactServiceId = "";
+export const contactTemplateId = "";
+export const contactPublicKey = "";

@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react'
-import { contactItems } from './Utils'
+import { contactItems, contactPublicKey, contactServiceId, contactTemplateId } from './Utils'
 import emailjs from '@emailjs/browser';
 const Contact = ({cuRef}) => {
     const [canSend, setCanSend] = useState(true);
@@ -16,15 +16,15 @@ const Contact = ({cuRef}) => {
         if(!canSend) return;
         setCanSend(false);
         emailjs.send(
-            "service_yblq6uw",
-            "template_sl81zqt",
+            contactServiceId,
+            contactTemplateId,
             {
                 name: e.target.name.value,
                 email: e.target.email.value,
                 subject: e.target.subject.value,
                 message: e.target.message.value,
             },
-            "xLKkHn4_gMLm3Guq6"
+            contactPublicKey
         ).then(
             (result) => {
                 ref.current.innerHTML = 'Successfully Sent';
