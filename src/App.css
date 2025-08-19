@@ -1,0 +1,223 @@
+.custom-grid {
+	position: absolute;
+	/* z-index: 10; */
+	flex: 1;
+	background-image: linear-gradient(to right, white, rgba(0, 0, 0, 0) 1px), linear-gradient(to bottom, white, rgba(0, 0, 0, 0) 1px);
+	background-size: 70px 70px;
+	background-repeat: repeat;
+}
+
+
+
+
+.heading{
+	text-wrap: none;
+	font-size: clamp(30px, 3vw, 50px);
+}
+
+.job-heading{
+	font-size: clamp(25px, 2.7vw, 40px);
+}
+
+.desc-heading{
+	font-size: clamp(12px, 1vw, 16px);
+}
+
+
+.nav-blur{
+	backdrop-filter: blur(20px);
+	background: rgba(255, 0, 0, 0.437);
+}
+
+.nav-border{
+	backdrop-filter: blur(20px);
+	background: linear-gradient(to right,rgba(55, 7, 138, 0.256), rgba(77, 14, 100, 0.404)) ;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.305);
+}
+
+.nav-item{
+	scale: 1;
+	transition: all .1s linear;
+	/* border-bottom: 1px solid white; */
+}
+.nav-item:hover{
+	scale: 1.1;
+	transition: all .1s linear;
+}
+
+
+.scale-effect:hover{
+	scale: 1.1;
+	transition: all .1s linear;
+}
+
+.nav-default{
+	transition: all .3s linear;
+}
+.nav-hide{
+	transform: translateY(-100px);
+	transition: all .3s linear;
+}
+
+.button-type1{
+	background-color: rgb(255, 255, 255);
+	border-radius: 10px;
+	color: black;
+	box-shadow: -2px -2px 7px 0px rgba(255, 255, 255, 0.339), 2px 2px 5px 0px rgba(255, 255, 255, 0.225);
+}
+
+.button-type2{
+	background: transparent;
+	border-radius: 10px;
+	color: white;
+	border: 1px solid rgb(136, 136, 241);
+}
+
+.button-icon{
+	display: inline-block;
+	/* background-color: red; */
+	width: 30px !important;
+	height: 30px !important;
+	/* aspect-ratio: 1  1; */
+	background-size: contain;
+	background-repeat: no-repeat;
+}
+
+
+.name-default{
+	height: 70px;
+	transition: all .5s linear;
+}
+
+.name-final{
+	height: 0 !important;
+	transition: all .5s linear;
+}
+
+
+.content-padding{
+	padding: 30px 10vw;
+}
+
+.skill-default{
+	position: relative;
+	transition: all .2s linear;
+	cursor: pointer;
+	border: 1px solid rgb(203, 202, 202);
+	background-color: rgb(34, 27, 61);
+	margin-top: 10px;
+}
+
+.skill-hover:hover{
+	scale: 1.5;
+	z-index: 999;
+	transition: all .2s linear;
+	border-width: 0.5px;
+}
+
+.skill-progress{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(1, 1, 1, 0.296);
+	top: 0;
+	border-radius: 7px;
+	opacity: 0;
+	transition: all .2s linear;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	font-size: 12px;
+	backdrop-filter: blur(2px);
+}
+
+.skill-progress:hover{
+	opacity: 1;
+	transition: all .2s linear;
+}
+
+.card-f{
+	background-color: rgb(16, 16, 43);
+	border: 1px solid rgb(65, 65, 65);
+	/* width: 300px; */
+	flex-shrink: 0;
+}
+
+.project-scroll{
+	flex-wrap: nowrap;
+	display: flex;
+	overflow-x: scroll;
+	-ms-overflow-style: none;  /* IE and Edge */
+	scrollbar-width: none; 
+	/* transition: all .3s linear; */
+}
+
+.project-scroll::-webkit-scrollbar{
+	display: none;
+}
+
+.send-success{
+	background: linear-gradient(to bottom, rgb(10, 207, 10), rgb(4, 185, 4)) !important;
+	height: 0;
+	/* font-size: 16px !important; */
+	transition: all .3s ease-in-out;
+	animation: success 2s ease-in-out 1;
+}
+
+@keyframes success {
+	0%{
+		height: 0%;
+		font-size: 0;
+	}
+
+	30%{
+		height: 100%;
+		font-size: 16px;
+		top: 0;
+		/* bottom: 0 !important; */
+	}
+
+	70%{
+		height: 100%;
+		font-size: 16px;
+		top: 0;
+		/* bottom: 0 !important; */
+
+	}
+	100%{
+		height: 0%;
+		font-size: 0;
+		top: 100%;
+		/* bottom: 0 !important; */
+	}
+}
+
+
+.first-load{
+	animation: onLoad .5s linear 1;
+}
+
+@keyframes onLoad {
+	0%{ 
+		scale: 0.9;
+	}
+	100%{
+		scale: 1;
+	}
+}
+
+#hero, #skills, #project, #contact{
+	transition: all .2s linear;
+}
+
+
+.blink{
+	animation: blinking .7s linear infinite;
+	transition: all .3s linear;
+}
+
+@keyframes blinking {
+	0%{ opacity: 0; }
+	100%{opacity: 1;}
+}
